@@ -4,14 +4,21 @@
 ### Running Commands
 #### To use the *lorem ipsum* commands, in visual studios code press <kbd>F1</kbd> and type the command you want to run. To add keybindings, open your keyboard shortcut settings (<kbd>Ctrl</kbd>+<kbd>K</kbd>+<kbd>S</kbd>) and bind the keys that you want to the command that you want.
 ### Generating data
-#### There are 6 commands to generate sample text and 1 way to generate sample images.
-- `Generate byte`
-- `Generate word`
-- `Generate sentences`
-- `Generate paragraph`
-- `Generate page`
-- `Generate list in code`
+#### There is 1 command to generate text and 1 command to generate image.
+- `Generate text`
+    - `byte`
+    - `word`
+    - `sentence`
+    - `paragraph`
+    - `page`
+    - `code`
 - `Generate image`
+    - `1:1`
+    - `2:3`
+    - `4:5`
+    - `5:6`
+    - `5:7`
+    - `16:9`
+    - `11:14`
 ### Changing language
-#### Requires v`>=2.2.2`
 #### To change the language, first run the `Download and change lorem ipsum language` command. Second select the language that you want to use. Third, verify that the language was updated by checking the `lorem_ipsum.language` setting in `.vscode/settings.json`.
